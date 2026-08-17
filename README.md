@@ -12,7 +12,7 @@ A small [SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) extension that ad
 
 ## Installation
 
-Clone/copy this folder into your SwarmUI install's `src/Extensions/` directory, then restart SwarmUI
+Copy this repository into your SwarmUI install's `src/Extensions/` directory, then restart SwarmUI
 (or use `update-windows.bat` / `update-linuxmac.sh`, which also rebuilds extensions).
 
 ## License
